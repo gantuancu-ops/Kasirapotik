@@ -1,0 +1,2 @@
+# Kasirapotik
+Aplikasi Kasir Apotek
